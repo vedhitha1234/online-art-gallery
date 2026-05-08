@@ -93,4 +93,4 @@ Open `index.html` in your browser
 
 ## 🙌 Author
 
-K RAMYA
+M VEDHITHA
